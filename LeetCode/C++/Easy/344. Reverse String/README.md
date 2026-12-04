@@ -1,6 +1,6 @@
 # 📝 344. Reverse String (LeetCode)
 
-🔗 [Problem Link](https://leetcode.com/problems/reverse-string/?envType=problem-list-v2&envId=string)
+🔗 [Problem Link](https://leetcode.com/problems/reverse-string/)
 
 ![Difficulty](https://img.shields.io/badge/Difficulty-Easy-brightgreen) ![Language](https://img.shields.io/badge/Language-C++-blue)
 
@@ -8,8 +8,8 @@
 Two Pointers, String
 
 ### 🚀 Performance
-- **Runtime:** N/A
-- **Memory:** N/A
+- **Runtime:** 0 ms
+- **Memory:** 27.1 MB
 
 ---
 
@@ -19,17 +19,19 @@ Write a function that reverses a string. The input string is given as an array o
 
 You must do this by modifying the input array  [in-place](https://en.wikipedia.org/wiki/In-place_algorithm)  with  `O(1)`  extra memory.
 
-OriginalC++ **Example 1:**
+**Example 1:**
 
 ```
-Input:vector<char> s = {'h', 'e', 'l', 'l', 'o'};Output: ["o","l","l","e","h"]
+Input: s = ["h","e","l","l","o"]
+Output: ["o","l","l","e","h"]
 
 ```
 
 **Example 2:**
 
 ```
-Input:vector<char> s = {'H', 'a', 'n', 'n', 'a', 'h'};Output: ["h","a","n","n","a","H"]
+Input: s = ["H","a","n","n","a","h"]
+Output: ["h","a","n","n","a","H"]
 
 ```
 

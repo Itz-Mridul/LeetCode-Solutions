@@ -8,8 +8,8 @@
 Linked List, Math, Recursion
 
 ### 🚀 Performance
-- **Runtime:** 1 ms
-- **Memory:** 77 MB
+- **Runtime:** N/A
+- **Memory:** N/A
 
 ---
 
